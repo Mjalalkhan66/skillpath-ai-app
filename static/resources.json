@@ -1,0 +1,775 @@
+{
+ "checked": "2026-12-03",
+ "subjects": {
+  "python": "Python programming",
+  "math": "Mathematics & statistics",
+  "data": "Data analysis",
+  "sql": "SQL & databases",
+  "ml": "Machine learning",
+  "dl": "Deep learning",
+  "genai": "Generative AI",
+  "web": "Web development",
+  "cs": "Computer science",
+  "security": "Cybersecurity",
+  "tools": "Git & tools"
+ },
+ "courses": [
+  {
+   "id": "k-prog",
+   "title": "Kaggle Learn: Intro to Programming",
+   "platform": "Kaggle Learn",
+   "subject": "python",
+   "level": "Beginner",
+   "duration": "Short course",
+   "instructor": "Kaggle",
+   "url": "https://www.kaggle.com/learn/intro-to-programming",
+   "cert": "free",
+   "desc": "Your first steps in Python for people with no coding experience.",
+   "note": "",
+   "v": 1
+  },
+  {
+   "id": "k-python",
+   "title": "Kaggle Learn: Python",
+   "platform": "Kaggle Learn",
+   "subject": "python",
+   "level": "Beginner",
+   "duration": "~5 hours",
+   "instructor": "Kaggle",
+   "url": "https://www.kaggle.com/learn/python",
+   "cert": "free",
+   "desc": "Core Python for data science: functions, lists, loops, libraries.",
+   "note": "",
+   "v": 1
+  },
+  {
+   "id": "cs50p",
+   "title": "CS50's Introduction to Programming with Python",
+   "platform": "Harvard CS50",
+   "subject": "python",
+   "level": "Beginner",
+   "duration": "~10 weeks",
+   "instructor": "David J. Malan",
+   "url": "https://cs50.harvard.edu/python/",
+   "cert": "check",
+   "desc": "University-level Python course with lectures, notes and problem sets.",
+   "note": "Free to learn; check the course page for certificate terms.",
+   "v": 0
+  },
+  {
+   "id": "fcc-py",
+   "title": "freeCodeCamp Curriculum: Python",
+   "platform": "freeCodeCamp",
+   "subject": "python",
+   "level": "Beginner",
+   "duration": "Self-paced",
+   "instructor": "freeCodeCamp",
+   "url": "https://www.freecodecamp.org/learn",
+   "cert": "free",
+   "desc": "Interactive lessons, labs and a free verified Python certification.",
+   "note": "The curriculum is being updated: open the Python section on the page.",
+   "v": 1
+  },
+  {
+   "id": "khan-la",
+   "title": "Khan Academy: Linear Algebra",
+   "platform": "Khan Academy",
+   "subject": "math",
+   "level": "Beginner",
+   "duration": "Self-paced",
+   "instructor": "Khan Academy",
+   "url": "https://www.khanacademy.org/math/linear-algebra",
+   "cert": "none",
+   "desc": "Vectors, matrices and transformations explained step by step.",
+   "note": "",
+   "v": 0
+  },
+  {
+   "id": "khan-st",
+   "title": "Khan Academy: Statistics and Probability",
+   "platform": "Khan Academy",
+   "subject": "math",
+   "level": "Beginner",
+   "duration": "Self-paced",
+   "instructor": "Khan Academy",
+   "url": "https://www.khanacademy.org/math/statistics-probability",
+   "cert": "none",
+   "desc": "Probability, distributions and inference with practice exercises.",
+   "note": "",
+   "v": 0
+  },
+  {
+   "id": "khan-calc",
+   "title": "Khan Academy: Calculus 1",
+   "platform": "Khan Academy",
+   "subject": "math",
+   "level": "Beginner",
+   "duration": "Self-paced",
+   "instructor": "Khan Academy",
+   "url": "https://www.khanacademy.org/math/calculus-1",
+   "cert": "none",
+   "desc": "Limits, derivatives and integrals.",
+   "note": "",
+   "v": 0
+  },
+  {
+   "id": "mit-la",
+   "title": "MIT OpenCourseWare: Linear Algebra (18.06)",
+   "platform": "MIT OpenCourseWare",
+   "subject": "math",
+   "level": "Intermediate",
+   "duration": "Semester course",
+   "instructor": "Gilbert Strang",
+   "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+   "cert": "none",
+   "desc": "Classic university lectures and problem sets.",
+   "note": "",
+   "v": 0
+  },
+  {
+   "id": "k-pandas",
+   "title": "Kaggle Learn: Pandas",
+   "platform": "Kaggle Learn",
+   "subject": "data",
+   "level": "Beginner",
+   "duration": "~4 hours",
+   "instructor": "Kaggle",
+   "url": "https://www.kaggle.com/learn/pandas",
+   "cert": "free",
+   "desc": "Hands-on data manipulation with pandas.",
+   "note": "",
+   "v": 1
+  },
+  {
+   "id": "k-viz",
+   "title": "Kaggle Learn: Data Visualization",
+   "platform": "Kaggle Learn",
+   "subject": "data",
+   "level": "Beginner",
+   "duration": "~4 hours",
+   "instructor": "Kaggle",
+   "url": "https://www.kaggle.com/learn/data-visualization",
+   "cert": "free",
+   "desc": "Charts and plots with seaborn.",
+   "note": "",
+   "v": 1
+  },
+  {
+   "id": "k-clean",
+   "title": "Kaggle Learn: Data Cleaning",
+   "platform": "Kaggle Learn",
+   "subject": "data",
+   "level": "Beginner",
+   "duration": "~4 hours",
+   "instructor": "Kaggle",
+   "url": "https://www.kaggle.com/learn/data-cleaning",
+   "cert": "free",
+   "desc": "Handle missing values, scaling, parsing and inconsistent data.",
+   "note": "",
+   "v": 1
+  },
+  {
+   "id": "k-sql",
+   "title": "Kaggle Learn: Intro to SQL",
+   "platform": "Kaggle Learn",
+   "subject": "sql",
+   "level": "Beginner",
+   "duration": "~3 hours",
+   "instructor": "Kaggle",
+   "url": "https://www.kaggle.com/learn/intro-to-sql",
+   "cert": "free",
+   "desc": "Query databases with SQL using Google BigQuery.",
+   "note": "",
+   "v": 1
+  },
+  {
+   "id": "k-asql",
+   "title": "Kaggle Learn: Advanced SQL",
+   "platform": "Kaggle Learn",
+   "subject": "sql",
+   "level": "Intermediate",
+   "duration": "~4 hours",
+   "instructor": "Kaggle",
+   "url": "https://www.kaggle.com/learn/advanced-sql",
+   "cert": "free",
+   "desc": "Joins, analytic functions and writing efficient queries.",
+   "note": "",
+   "v": 1
+  },
+  {
+   "id": "k-ml",
+   "title": "Kaggle Learn: Intro to Machine Learning",
+   "platform": "Kaggle Learn",
+   "subject": "ml",
+   "level": "Beginner",
+   "duration": "~3 hours",
+   "instructor": "Kaggle",
+   "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+   "cert": "free",
+   "desc": "Build your first models: validation, random forests, overfitting.",
+   "note": "",
+   "v": 1
+  },
+  {
+   "id": "k-iml",
+   "title": "Kaggle Learn: Intermediate Machine Learning",
+   "platform": "Kaggle Learn",
+   "subject": "ml",
+   "level": "Intermediate",
+   "duration": "~4 hours",
+   "instructor": "Kaggle",
+   "url": "https://www.kaggle.com/learn/intermediate-machine-learning",
+   "cert": "free",
+   "desc": "Missing values, categorical data, pipelines and XGBoost.",
+   "note": "",
+   "v": 1
+  },
+  {
+   "id": "g-mlcc",
+   "title": "Google Machine Learning Crash Course",
+   "platform": "Google for Developers",
+   "subject": "ml",
+   "level": "Intermediate",
+   "duration": "~15 hours",
+   "instructor": "Google",
+   "url": "https://developers.google.com/machine-learning/crash-course",
+   "cert": "none",
+   "desc": "Practical introduction to ML with videos, readings and exercises.",
+   "note": "",
+   "v": 0
+  },
+  {
+   "id": "ms-ml",
+   "title": "Machine Learning for Beginners",
+   "platform": "Microsoft (GitHub)",
+   "subject": "ml",
+   "level": "Beginner",
+   "duration": "~12 weeks",
+   "instructor": "Microsoft Cloud Advocates",
+   "url": "https://github.com/microsoft/ML-For-Beginners",
+   "cert": "none",
+   "desc": "A 12-week, project-based classic machine learning curriculum.",
+   "note": "",
+   "v": 0
+  },
+  {
+   "id": "k-dl",
+   "title": "Kaggle Learn: Intro to Deep Learning",
+   "platform": "Kaggle Learn",
+   "subject": "dl",
+   "level": "Intermediate",
+   "duration": "~4 hours",
+   "instructor": "Kaggle",
+   "url": "https://www.kaggle.com/learn/intro-to-deep-learning",
+   "cert": "free",
+   "desc": "Neural networks with Keras and TensorFlow.",
+   "note": "",
+   "v": 1
+  },
+  {
+   "id": "k-cv",
+   "title": "Kaggle Learn: Computer Vision",
+   "platform": "Kaggle Learn",
+   "subject": "dl",
+   "level": "Intermediate",
+   "duration": "~4 hours",
+   "instructor": "Kaggle",
+   "url": "https://www.kaggle.com/learn/computer-vision",
+   "cert": "free",
+   "desc": "Convolutional networks and image classification.",
+   "note": "",
+   "v": 1
+  },
+  {
+   "id": "fastai",
+   "title": "Practical Deep Learning for Coders",
+   "platform": "fast.ai",
+   "subject": "dl",
+   "level": "Intermediate",
+   "duration": "~30 hours",
+   "instructor": "Jeremy Howard",
+   "url": "https://course.fast.ai/",
+   "cert": "none",
+   "desc": "Top-down, code-first deep learning course.",
+   "note": "",
+   "v": 0
+  },
+  {
+   "id": "hf-llm",
+   "title": "Hugging Face LLM Course",
+   "platform": "Hugging Face",
+   "subject": "genai",
+   "level": "Intermediate",
+   "duration": "Self-paced",
+   "instructor": "Hugging Face",
+   "url": "https://huggingface.co/learn/llm-course",
+   "cert": "none",
+   "desc": "Transformers, fine-tuning and building with large language models.",
+   "note": "",
+   "v": 0
+  },
+  {
+   "id": "hf-agents",
+   "title": "Hugging Face AI Agents Course",
+   "platform": "Hugging Face",
+   "subject": "genai",
+   "level": "Intermediate",
+   "duration": "Self-paced",
+   "instructor": "Hugging Face",
+   "url": "https://huggingface.co/learn/agents-course",
+   "cert": "check",
+   "desc": "Learn to build and deploy AI agents.",
+   "note": "Free to learn; check the page for certificate details.",
+   "v": 0
+  },
+  {
+   "id": "ms-genai",
+   "title": "Generative AI for Beginners",
+   "platform": "Microsoft (GitHub)",
+   "subject": "genai",
+   "level": "Beginner",
+   "duration": "Self-paced",
+   "instructor": "Microsoft Cloud Advocates",
+   "url": "https://github.com/microsoft/generative-ai-for-beginners",
+   "cert": "none",
+   "desc": "Lessons on prompting, RAG, agents and building generative AI apps.",
+   "note": "",
+   "v": 0
+  },
+  {
+   "id": "mdn",
+   "title": "MDN: Learn Web Development",
+   "platform": "MDN Web Docs",
+   "subject": "web",
+   "level": "Beginner",
+   "duration": "Self-paced",
+   "instructor": "Mozilla",
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+   "cert": "none",
+   "desc": "HTML, CSS and JavaScript from the web standards experts.",
+   "note": "",
+   "v": 0
+  },
+  {
+   "id": "odin",
+   "title": "The Odin Project",
+   "platform": "The Odin Project",
+   "subject": "web",
+   "level": "Beginner",
+   "duration": "Self-paced",
+   "instructor": "The Odin Project",
+   "url": "https://www.theodinproject.com/",
+   "cert": "none",
+   "desc": "Free project-based full-stack web development path.",
+   "note": "",
+   "v": 0
+  },
+  {
+   "id": "fcc-web",
+   "title": "freeCodeCamp Curriculum: Web Development",
+   "platform": "freeCodeCamp",
+   "subject": "web",
+   "level": "Beginner",
+   "duration": "Self-paced",
+   "instructor": "freeCodeCamp",
+   "url": "https://www.freecodecamp.org/learn",
+   "cert": "free",
+   "desc": "HTML, CSS, JavaScript and frameworks with free certifications.",
+   "note": "Open the web sections on the page.",
+   "v": 1
+  },
+  {
+   "id": "cs50x",
+   "title": "CS50: Introduction to Computer Science",
+   "platform": "Harvard CS50",
+   "subject": "cs",
+   "level": "Beginner",
+   "duration": "~11 weeks",
+   "instructor": "David J. Malan",
+   "url": "https://cs50.harvard.edu/x/",
+   "cert": "check",
+   "desc": "Algorithms, data structures, C, Python and SQL.",
+   "note": "Free to learn; check the course page for certificate terms.",
+   "v": 0
+  },
+  {
+   "id": "ibm",
+   "title": "IBM SkillsBuild",
+   "platform": "IBM SkillsBuild",
+   "subject": "cs",
+   "level": "Beginner",
+   "duration": "Self-paced",
+   "instructor": "IBM",
+   "url": "https://skillsbuild.org/",
+   "cert": "check",
+   "desc": "Free courses in AI, cybersecurity, data and professional skills.",
+   "note": "Free learning; credentials vary by course.",
+   "v": 1
+  },
+  {
+   "id": "msl",
+   "title": "Microsoft Learn: Training",
+   "platform": "Microsoft Learn",
+   "subject": "cs",
+   "level": "Beginner",
+   "duration": "Self-paced",
+   "instructor": "Microsoft",
+   "url": "https://learn.microsoft.com/en-us/training/",
+   "cert": "none",
+   "desc": "Free learning paths for development, data, AI and cloud.",
+   "note": "",
+   "v": 0
+  },
+  {
+   "id": "cisco",
+   "title": "Cisco Networking Academy: Skills for All",
+   "platform": "Cisco Networking Academy",
+   "subject": "security",
+   "level": "Beginner",
+   "duration": "Self-paced",
+   "instructor": "Cisco",
+   "url": "https://www.netacad.com/",
+   "cert": "free",
+   "desc": "Free Introduction to Cybersecurity and networking courses with digital badges.",
+   "note": "Some courses on the site are paid; pick the free ones.",
+   "v": 1
+  },
+  {
+   "id": "thm-pre",
+   "title": "TryHackMe: Pre Security path",
+   "platform": "TryHackMe",
+   "subject": "security",
+   "level": "Beginner",
+   "duration": "Self-paced",
+   "instructor": "TryHackMe",
+   "url": "https://tryhackme.com/path/outline/presecurity",
+   "cert": "none",
+   "desc": "Networking, web, Linux and basic security concepts through browser labs.",
+   "note": "Many rooms are free; some content needs a paid subscription.",
+   "v": 1
+  },
+  {
+   "id": "thm-owasp",
+   "title": "TryHackMe: OWASP Top 10 room",
+   "platform": "TryHackMe",
+   "subject": "security",
+   "level": "Beginner",
+   "duration": "Self-paced",
+   "instructor": "TryHackMe",
+   "url": "https://tryhackme.com/room/owasptop10",
+   "cert": "none",
+   "desc": "Practical exercises on common web vulnerabilities.",
+   "note": "Check whether the room is free on the page.",
+   "v": 1
+  },
+  {
+   "id": "owasp",
+   "title": "OWASP Top Ten",
+   "platform": "OWASP",
+   "subject": "security",
+   "level": "Beginner",
+   "duration": "Reading",
+   "instructor": "OWASP Foundation",
+   "url": "https://owasp.org/www-project-top-ten/",
+   "cert": "none",
+   "desc": "The standard awareness document for web application security risks.",
+   "note": "",
+   "v": 1
+  },
+  {
+   "id": "gh-skills",
+   "title": "GitHub Skills",
+   "platform": "GitHub",
+   "subject": "tools",
+   "level": "Beginner",
+   "duration": "Short courses",
+   "instructor": "GitHub",
+   "url": "https://skills.github.com/",
+   "cert": "none",
+   "desc": "Learn Git and GitHub with interactive, hands-on exercises.",
+   "note": "",
+   "v": 0
+  },
+  {
+   "id": "git-book",
+   "title": "Pro Git (free book)",
+   "platform": "Git",
+   "subject": "tools",
+   "level": "Beginner",
+   "duration": "Self-paced",
+   "instructor": "Scott Chacon & Ben Straub",
+   "url": "https://git-scm.com/book/en/v2",
+   "cert": "none",
+   "desc": "The full Git book, free online.",
+   "note": "",
+   "v": 0
+  }
+ ],
+ "videos": [
+  {
+   "title": "Learn Python for Data Science – Full Course for Beginners",
+   "desc": "freeCodeCamp.org · about 17 hours · Frank Andrade",
+   "url": "https://www.youtube.com/watch?v=CMEWVn1uZpQ",
+   "kind": "video",
+   "subjects": [
+    "python",
+    "data"
+   ],
+   "v": 1
+  },
+  {
+   "title": "freeCodeCamp.org",
+   "desc": "Full-length free courses on programming, data, AI and web",
+   "url": "https://www.youtube.com/@freecodecamp",
+   "kind": "channel",
+   "subjects": [
+    "python",
+    "data",
+    "sql",
+    "dl",
+    "web",
+    "cs",
+    "tools",
+    "security"
+   ],
+   "v": 0
+  },
+  {
+   "title": "Corey Schafer",
+   "desc": "Clear Python tutorials",
+   "url": "https://www.youtube.com/@coreyms",
+   "kind": "channel",
+   "subjects": [
+    "python",
+    "data",
+    "tools"
+   ],
+   "v": 0
+  },
+  {
+   "title": "3Blue1Brown",
+   "desc": "Visual maths: linear algebra, calculus, neural networks",
+   "url": "https://www.youtube.com/@3blue1brown",
+   "kind": "channel",
+   "subjects": [
+    "math",
+    "dl"
+   ],
+   "v": 0
+  },
+  {
+   "title": "StatQuest with Josh Starmer",
+   "desc": "Statistics and machine learning explained simply",
+   "url": "https://www.youtube.com/@statquest",
+   "kind": "channel",
+   "subjects": [
+    "math",
+    "ml",
+    "dl"
+   ],
+   "v": 0
+  },
+  {
+   "title": "Khan Academy",
+   "desc": "Maths and statistics lessons",
+   "url": "https://www.youtube.com/@khanacademy",
+   "kind": "channel",
+   "subjects": [
+    "math"
+   ],
+   "v": 0
+  },
+  {
+   "title": "Professor Leonard",
+   "desc": "Long-form calculus and statistics lectures",
+   "url": "https://www.youtube.com/@ProfessorLeonard",
+   "kind": "channel",
+   "subjects": [
+    "math"
+   ],
+   "v": 0
+  },
+  {
+   "title": "Kaggle",
+   "desc": "Data science tutorials and live coding",
+   "url": "https://www.youtube.com/@kaggle",
+   "kind": "channel",
+   "subjects": [
+    "data",
+    "ml",
+    "dl"
+   ],
+   "v": 0
+  },
+  {
+   "title": "Alex The Analyst",
+   "desc": "Data analysis, SQL and portfolio projects",
+   "url": "https://www.youtube.com/@AlexTheAnalyst",
+   "kind": "channel",
+   "subjects": [
+    "data",
+    "sql"
+   ],
+   "v": 0
+  },
+  {
+   "title": "Krish Naik",
+   "desc": "Data science and machine learning tutorials",
+   "url": "https://www.youtube.com/@krishnaik06",
+   "kind": "channel",
+   "subjects": [
+    "data",
+    "ml",
+    "genai"
+   ],
+   "v": 0
+  },
+  {
+   "title": "Stanford Online",
+   "desc": "University lectures including machine learning",
+   "url": "https://www.youtube.com/@stanfordonline",
+   "kind": "channel",
+   "subjects": [
+    "ml",
+    "dl"
+   ],
+   "v": 0
+  },
+  {
+   "title": "Sentdex",
+   "desc": "Python for machine learning and applied AI",
+   "url": "https://www.youtube.com/@sentdex",
+   "kind": "channel",
+   "subjects": [
+    "python",
+    "ml"
+   ],
+   "v": 0
+  },
+  {
+   "title": "Andrej Karpathy",
+   "desc": "Build neural networks and LLMs from scratch",
+   "url": "https://www.youtube.com/@AndrejKarpathy",
+   "kind": "channel",
+   "subjects": [
+    "dl",
+    "genai"
+   ],
+   "v": 0
+  },
+  {
+   "title": "Hugging Face",
+   "desc": "Tutorials on transformers and open models",
+   "url": "https://www.youtube.com/@HuggingFace",
+   "kind": "channel",
+   "subjects": [
+    "genai",
+    "dl"
+   ],
+   "v": 0
+  },
+  {
+   "title": "Fireship",
+   "desc": "Fast, modern developer explainers",
+   "url": "https://www.youtube.com/@Fireship",
+   "kind": "channel",
+   "subjects": [
+    "web",
+    "genai",
+    "tools"
+   ],
+   "v": 0
+  },
+  {
+   "title": "Traversy Media",
+   "desc": "Web development crash courses",
+   "url": "https://www.youtube.com/@TraversyMedia",
+   "kind": "channel",
+   "subjects": [
+    "web"
+   ],
+   "v": 0
+  },
+  {
+   "title": "Web Dev Simplified",
+   "desc": "Beginner-friendly web development",
+   "url": "https://www.youtube.com/@WebDevSimplified",
+   "kind": "channel",
+   "subjects": [
+    "web"
+   ],
+   "v": 0
+  },
+  {
+   "title": "The Net Ninja",
+   "desc": "Playlists on JavaScript, React, Node and more",
+   "url": "https://www.youtube.com/@NetNinja",
+   "kind": "channel",
+   "subjects": [
+    "web"
+   ],
+   "v": 0
+  },
+  {
+   "title": "CS50",
+   "desc": "Harvard CS50 lectures",
+   "url": "https://www.youtube.com/@cs50",
+   "kind": "channel",
+   "subjects": [
+    "cs",
+    "python"
+   ],
+   "v": 0
+  },
+  {
+   "title": "Abdul Bari",
+   "desc": "Algorithms and data structures",
+   "url": "https://www.youtube.com/@abdul_bari",
+   "kind": "channel",
+   "subjects": [
+    "cs"
+   ],
+   "v": 0
+  },
+  {
+   "title": "NetworkChuck",
+   "desc": "Networking and cybersecurity for beginners",
+   "url": "https://www.youtube.com/@NetworkChuck",
+   "kind": "channel",
+   "subjects": [
+    "security"
+   ],
+   "v": 0
+  },
+  {
+   "title": "The Cyber Mentor",
+   "desc": "Ethical hacking and penetration testing",
+   "url": "https://www.youtube.com/@TheCyberMentor",
+   "kind": "channel",
+   "subjects": [
+    "security"
+   ],
+   "v": 0
+  },
+  {
+   "title": "Professor Messer",
+   "desc": "Free IT and security certification training",
+   "url": "https://www.youtube.com/@professormesser",
+   "kind": "channel",
+   "subjects": [
+    "security"
+   ],
+   "v": 0
+  },
+  {
+   "title": "John Hammond",
+   "desc": "Hands-on security walkthroughs",
+   "url": "https://www.youtube.com/@_JohnHammond",
+   "kind": "channel",
+   "subjects": [
+    "security"
+   ],
+   "v": 0
+  }
+ ]
+}
